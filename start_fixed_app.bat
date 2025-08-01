@@ -1,0 +1,9 @@
+@echo off
+echo Starting Brain Tumor Detection App (TensorFlow-Free Version)...
+cd /d "c:\Users\Quantum\Desktop\Computer Visoin Project"
+echo Activating virtual environment...
+call .venv\Scripts\activate.bat
+echo Starting Streamlit app...
+python -m streamlit run app_fixed.py --server.port 8514 --server.headless true
+echo App should be running at http://localhost:8514
+pause
